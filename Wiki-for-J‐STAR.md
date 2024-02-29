@@ -18,5 +18,5 @@ sudo dpkg --clear-avail
 sudo apt update
 sudo apt remove make
 #sudo apt autoremove
-sudo apt install make
+sudo apt install -y make
 ```
