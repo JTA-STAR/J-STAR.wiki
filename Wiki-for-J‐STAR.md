@@ -1,6 +1,6 @@
 Welcome to the J-STAR wiki!
 
-How do I synchronize network time?
+### How do I synchronize network time?
 
 ```
 sudo apt install -y ntpdate
