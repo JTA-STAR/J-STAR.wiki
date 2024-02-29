@@ -25,7 +25,9 @@ sudo apt install -y make
 sudo apt-get install -y shellinabox
 ```
 
-Modify /etc/default/shellinabox
+Modify config:
+`sudo vi /etc/default/shellinabox`
+
 ```
 # Should shellinaboxd start automatically
 SHELLINABOX_DAEMON_START=1
