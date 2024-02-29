@@ -53,3 +53,13 @@ SHELLINABOX_ARGS="--no-beep --disable-ssl-menu --disable-ssl --css=/etc/shellina
 Restart service
 `sudo systemctl restart shellinabox`
 
+### Change Python version from V3 to V2
+```
+#修改默认python版本为 Python2
+sudo rm /usr/bin/python
+sudo ln -s /usr/bin/python2  /usr/bin/python #源，目标
+
+#恢复Python3 
+sudo rm /usr/bin/python  #改成python3， PyURSP用
+sudo ln -s /usr/bin/python3  /usr/bin/python #源，目标
+```
