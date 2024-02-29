@@ -20,3 +20,34 @@ sudo apt remove make
 #sudo apt autoremove
 sudo apt install -y make
 ```
+### How do install WebSSH (shellinabox)
+```
+sudo apt-get install -y shellinabox
+```
+
+Modify /etc/default/shellinabox
+```
+# Should shellinaboxd start automatically
+SHELLINABOX_DAEMON_START=1
+
+# TCP port that shellinboxd's webserver listens on
+
+# Parameters that are managed by the system and usually should not need
+# changing:
+# SHELLINABOX_DATADIR=/var/lib/shellinabox
+# SHELLINABOX_USER=shellinabox
+# SHELLINABOX_GROUP=shellinabox
+
+# Any optional arguments (e.g. extra service definitions).  Make sure
+# that that argument is quoted.
+#
+#   Beeps are disabled because of reports of the VLC plugin crashing
+#   Firefox on Linux/x86_64.
+SHELLINABOX_PORT=4200
+SHELLINABOX_PORT=4200
+SHELLINABOX_ARGS="--no-beep --disable-ssl-menu --disable-ssl --css=/etc/shellinabox/options-enabled/00_White\ On\ Black.css"
+```
+
+Restart service
+`sudo systemctl restart shellinabox`
+
