@@ -63,3 +63,19 @@ sudo ln -s /usr/bin/python2  /usr/bin/python #源，目标
 sudo rm /usr/bin/python  #改成python3， PyURSP用
 sudo ln -s /usr/bin/python3  /usr/bin/python #源，目标
 ```
+
+### Raspberry Pi 5B bookworm OS Desktop open Chrome and fullscreem
+
+add `/home/pi-star/.config/autostart/PI-STAR.desktop`
+
+```
+[Desktop Entry]
+Type=Application
+Name=Pi-Star
+Exec=/usr/bin/chromium-browser  --start-fullscreen http://localhost
+Terminal=false
+Icon=chromium-browser
+```
+
+NOT use `--start-maximized and --start-fullscreen`
+NOT use `@chromium-browser --noerrdialogs --start-fullscreen --incognito http://localhost' /home/pi/.config/lxsession/LXDE-pi/autostart`
