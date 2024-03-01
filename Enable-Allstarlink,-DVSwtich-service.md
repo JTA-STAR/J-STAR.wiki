@@ -1,3 +1,5 @@
+Just support J‐STAR for RPi4B 3B , not support RPi 5B, BPiM2, RPi 2W
+
 ```
 sudo systemctl enable asl-asterisk.service
 sudo systemctl restart asl-asterisk.service
