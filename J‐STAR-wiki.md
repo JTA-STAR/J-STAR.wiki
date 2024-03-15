@@ -100,3 +100,9 @@ sudo systemctl start mmdvm_bridge.service
 sudo systemctl enable analog_reflector.service
 sudo systemctl start analog_reflector.service
 ```
+
+### Modify Allstarlink supermon http login user/password
+
+`sudo htpasswd -b /var/www/dashboard/supermon/.htpasswd admin 'admin123'`
+
+![image](https://github.com/JTA-STAR/J-STAR/assets/22002824/e12b905b-1d12-4ec5-b0a5-5b6106ab354b)
