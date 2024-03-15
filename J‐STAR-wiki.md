@@ -106,3 +106,6 @@ sudo systemctl start analog_reflector.service
 `sudo htpasswd -b /var/www/dashboard/supermon/.htpasswd admin 'admin123'`
 
 ![image](https://github.com/JTA-STAR/J-STAR/assets/22002824/e12b905b-1d12-4ec5-b0a5-5b6106ab354b)
+
+![image](https://github.com/JTA-STAR/J-STAR/assets/22002824/fb0f8a12-bb04-4ce1-bf58-b94d900bd2c7)
+
