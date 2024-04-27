@@ -1,3 +1,5 @@
+New version guide in Discord: https://discord.gg/JySeg9BgaN
+
 First, enable Allstarlink DVSWitch Analog_reflector
 
 Just support J‐STAR for RPi4B 3B , not support RPi 5B, BPiM2, RPi 2W
